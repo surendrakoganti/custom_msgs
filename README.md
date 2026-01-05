@@ -1,2 +1,3 @@
 # custom_msgs
-Custom ROS2 Messages for Software Components
+
+Custom messages required for the ROS2 packages will be stored here
