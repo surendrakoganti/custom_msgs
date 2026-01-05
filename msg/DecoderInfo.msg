@@ -1,0 +1,4 @@
+int32 intersection_id
+int32 signal_group
+int32 event_state
+string intersection_name
